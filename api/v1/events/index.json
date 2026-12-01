@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-01T09:15:39Z",
+    "generated_at": "2026-12-01T10:15:42Z",
     "source": "elfsight",
-    "total_events": 37
+    "total_events": 38
   },
   "event_types": [
     {
@@ -876,6 +876,32 @@
       "venue_id": "free-willy",
       "directions_url": "https://maps.app.goo.gl/ET1BkkdgL9RusdeDA",
       "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/942c4f96-57c9-42a9-a1dd-65667c73cdf5/Free-Willy-November-30th-Black-and-White.jpg",
+      "description": "",
+      "color": "rgb(17, 85, 178)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Free Willy"
+      ]
+    },
+    {
+      "id": "7f0c4d29-31cd-4b79-a768-cdd8f1ffe94e",
+      "title": "Sexy Cowgirls Party",
+      "date": "2026-12-03",
+      "start_time": "14:00",
+      "end_time": "01:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Free Willy",
+      "venue_id": "free-willy",
+      "directions_url": "https://maps.app.goo.gl/ET1BkkdgL9RusdeDA",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/382e7946-4ec4-4fb4-9084-d5d03cd0879e/Free-Willy-December-3rd-Cowgirls.jpg",
       "description": "",
       "color": "rgb(17, 85, 178)",
       "button_link": null,
