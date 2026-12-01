@@ -144,3 +144,13 @@
 .site-footer-links a:hover {
     opacity: 1;
 }
+
+/* Seasonal highlight link (Christmas 2026). Remove the li from each page's nav after New Year. */
+.site-nav .site-nav-links a.site-nav-xmas,
+.site-nav .site-nav-links a.site-nav-xmas:link,
+.site-nav .site-nav-links a.site-nav-xmas:visited {
+    color: #ff3b4f;
+    font-weight: 800;
+    opacity: 1;
+}
+.site-nav .site-nav-links a.site-nav-xmas:hover { color: #ff6b7a; }

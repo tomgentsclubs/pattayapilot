@@ -56,6 +56,7 @@ body{background:var(--night);color:var(--frost);font-family:var(--body);font-siz
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--night)}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 main,header.hero,nav.strip,footer{position:relative;z-index:1}
+nav.site-nav{position:relative;z-index:25}
 .wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 a{color:inherit}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
@@ -63,7 +64,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
 :focus-visible{outline:2px solid var(--gold-2);outline-offset:3px;border-radius:6px}
 
 /* HERO */
-.hero{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3.2rem);padding-bottom:2.6rem;
+.hero{padding-top:3.2rem;padding-bottom:2.6rem;
   background:radial-gradient(1200px 500px at 50% -10%, rgba(228,185,97,.18), transparent 60%),
              radial-gradient(700px 400px at 90% 110%, rgba(195,38,61,.22), transparent 60%)}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:2.5rem;align-items:end}
@@ -207,6 +208,14 @@ section.chapter{padding-block:3.6rem 1rem}
 footer{padding-block:2.4rem 3rem;border-top:1px solid var(--pine-2);color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
 footer a{color:var(--gold-2)}
+.foot-links{display:flex;flex-wrap:wrap;gap:.6rem}
+.foot-links a{display:inline-flex;align-items:center;font-weight:800;text-decoration:none;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(228,185,97,.5)}
+.foot-links a:hover{background:rgba(228,185,97,.12)}
+/* finished parties stay on the page, dimmed (never black and white, real people are on the posters) */
+.card.is-past,.feature.is-past{opacity:.5;transition:opacity .3s}
+.card.is-past:hover,.feature.is-past:hover{opacity:.85}
+.card.is-past .actions,.feature.is-past .actions{display:none}
+.status.done{background:#2a3733;color:#cfd9d4;border:1px solid #3d4d48}
 
 dialog{border:0;padding:0;background:transparent;max-width:min(92vw,560px);max-height:92vh}
 dialog::backdrop{background:rgba(4,8,7,.88)}
@@ -287,8 +296,29 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
 @media (prefers-reduced-motion:reduce){.live-dot{animation:none}.card,.poster img{transition:none}}
 </style>
 
+<link rel="stylesheet" href="/site-nav.css">
+<script src="/site-nav.js" defer></script>
 </head>
 <body>
+<nav class="site-nav" aria-label="Main">
+    <div class="site-nav-bar">
+        <a href="/" class="site-nav-brand">Pattaya Pilot</a>
+        <button type="button" class="site-nav-toggle" aria-expanded="false" aria-controls="site-nav-links">&#9776; Menu</button>
+    </div>
+    <ul class="site-nav-links" id="site-nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/christmas/" class="site-nav-xmas" aria-current="page">Christmas</a></li>
+        <li><a href="/bar-crawls/">Bar Crawls</a></li>
+        <li><a href="/events/">Events</a></li>
+        <li><a href="https://www.gentsclubs.com/pool-parties" target="_blank" rel="noopener noreferrer">Pool Parties</a></li>
+        <li><a href="https://gentsclubs.com/ban-chang-trip" target="_blank" rel="noopener noreferrer">Day Trips</a></li>
+        <li><a href="https://uptoyouka.com/discover?ref=pattayapilot" target="_blank" rel="noopener noreferrer">Uptoyouka</a></li>
+        <li><a href="https://uptoyouka.com/tonight?ref=pattayapilot" target="_blank" rel="noopener noreferrer">Livestreams</a></li>
+        <li><a href="https://discord.gg/pattayamongers" target="_blank" rel="noopener noreferrer">Community</a></li>
+        <li><a href="https://lin.ee/tJwS2kU" target="_blank" rel="noopener noreferrer">Contact</a></li>
+        <li><a href="/about/">About</a></li>
+    </ul>
+</nav>
 <canvas id="snow" aria-hidden="true"></canvas>
 
 <header class="hero">
@@ -356,7 +386,7 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
 <footer>
   <div class="wrap">
     <div>Free entry at every party. Times are Pattaya time.</div>
-    <div>Every party, every day on the <a href="https://pattayapilot.com/events" target="_blank" rel="noopener">events calendar</a> · Questions on <a href="https://lin.ee/tJwS2kU" target="_blank" rel="noopener">LINE @691ouosc</a></div>
+    <div class="foot-links"><a href="/events/">Events Calendar</a><a href="https://lin.ee/tJwS2kU" target="_blank" rel="noopener">Contact us on LINE</a></div>
   </div>
 </footer>
 
@@ -575,6 +605,8 @@ function tick(){
       el.classList.toggle("done", p==="done");
       el.textContent = p==="live" ? "On now" : p==="done" ? "Finished" : (ev.d===todayP ? "Today" : ev.d===todayP+1 ? "Tomorrow" : "");
     });
+    const card = document.getElementById(ev.id);
+    if (card && ev.id !== "nye") card.classList.toggle("is-past", p==="done");
     const a = document.querySelector(`#days a[data-id="${ev.id}"]`);
     if (a){ a.classList.toggle("past", p==="done"); a.classList.toggle("today", ev.d===todayP); }
     if (!nextEv && p!=="done") nextEv = ev;
@@ -583,7 +615,7 @@ function tick(){
   if (!nextEv){
     label.textContent = "See you in 2027";
     document.getElementById("nextTitle").textContent = "Thanks for a great Christmas";
-    document.getElementById("nextWhere").textContent = "Every party on the events calendar";
+    document.getElementById("nextWhere").textContent = "Every party on the Events Calendar";
     document.getElementById("clock").hidden = true; dot.hidden = true; return;
   }
   const live = phase(nextEv, now) === "live";

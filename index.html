@@ -44,6 +44,31 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="/site-nav.css">
     <script src="/site-nav.js" defer></script>
+<style>
+/* Christmas 2026 homepage banner. Hides itself from 1 January 2027 (Pattaya time). */
+.xmas-banner{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:24px;margin:0 0 28px;padding:28px 32px;border-radius:20px;overflow:hidden;text-decoration:none;color:#f4efe4;
+  background:radial-gradient(600px 300px at 85% 30%,rgba(228,185,97,.28),transparent 60%),radial-gradient(500px 300px at 0% 100%,rgba(195,38,61,.45),transparent 60%),linear-gradient(135deg,#0c1714,#142a24);
+  border:2px solid #e4b961;box-shadow:0 18px 50px rgba(0,0,0,.45);transition:transform .25s ease,box-shadow .25s ease}
+.xmas-banner:hover{transform:translateY(-3px);box-shadow:0 24px 60px rgba(195,38,61,.35)}
+.xmas-banner .xb-eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;background:#c3263d;color:#fff;padding:5px 12px;border-radius:999px}
+.xmas-banner h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,5vw,3.4rem);line-height:1.02;margin:12px 0 8px;color:#fff}
+.xmas-banner h2 em{color:#e4b961}
+.xmas-banner p{font-size:1.02rem;line-height:1.5;color:#cfdcd5;max-width:46ch;margin:0 0 16px}
+.xmas-banner .xb-btn{display:inline-block;font-weight:800;background:#e4b961;color:#1b1407;padding:11px 20px;border-radius:999px}
+.xmas-banner .xb-posters{position:relative;height:250px}
+.xmas-banner .xb-posters img{position:absolute;top:50%;left:50%;width:44%;max-width:180px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;border:2px solid rgba(255,255,255,.85);box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.xmas-banner .xb-posters img:nth-child(1){transform:translate(-118%,-48%) rotate(-9deg)}
+.xmas-banner .xb-posters img:nth-child(2){transform:translate(-50%,-54%);z-index:2}
+.xmas-banner .xb-posters img:nth-child(3){transform:translate(18%,-48%) rotate(9deg)}
+@media (max-width:700px){
+  .xmas-banner{grid-template-columns:1fr;padding:22px 18px;gap:8px;text-align:center}
+  .xmas-banner p{margin-inline:auto}
+  .xmas-banner .xb-posters{order:-1;height:190px}
+  .xmas-banner .xb-btn{display:block}
+}
+.xmas-banner[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.xmas-banner{transition:none}.xmas-banner:hover{transform:none}}
+</style>
 </head>
 <body>
 <nav class="site-nav" aria-label="Main">
@@ -53,6 +78,7 @@
     </div>
     <ul class="site-nav-links" id="site-nav-links">
         <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/christmas/" class="site-nav-xmas">Christmas</a></li>
         <li><a href="/bar-crawls/">Bar Crawls</a></li>
         <li><a href="/events/">Events</a></li>
         <li><a href="https://www.gentsclubs.com/pool-parties" target="_blank" rel="noopener noreferrer">Pool Parties</a></li>
@@ -73,6 +99,22 @@
     </header>
     <main>
         <div class="container">
+<a href="/christmas/" class="xmas-banner" id="xmas-banner">
+                <div>
+                    <span class="xb-eyebrow">16 to 31 December</span>
+                    <h2>Christmas in <em>Pattaya</em></h2>
+                    <p>15 parties across our bars. 39 baht beers, a free Christmas bar crawl, the 12 Days of Christmas and a huge New Year's Eve party.</p>
+                    <span class="xb-btn">See every Christmas party</span>
+                </div>
+                <div class="xb-posters" aria-hidden="true">
+                    <img src="/christmas/posters/sale.jpg" alt="" loading="lazy">
+                    <img src="/christmas/posters/day07.jpg" alt="" loading="lazy">
+                    <img src="/christmas/posters/nye.jpg" alt="" loading="lazy">
+                </div>
+            </a>
+            <script>
+                if (Date.now() >= Date.UTC(2026, 11, 31, 17)) document.getElementById('xmas-banner').hidden = true;
+            </script>
             <div class="tiles">
                 <div class="tile tile-stretched">
                     <div class="tile-media">
