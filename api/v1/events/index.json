@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-01T10:15:42Z",
+    "generated_at": "2026-12-01T15:00:44Z",
     "source": "elfsight",
-    "total_events": 38
+    "total_events": 39
   },
   "event_types": [
     {
@@ -1068,6 +1068,32 @@
       "repeat_ends_date": null,
       "tags": [
         "The Brass House"
+      ]
+    },
+    {
+      "id": "0df6645c-54d4-4b53-8403-9f667adf73ef",
+      "title": "A Christmas Bar Crawl",
+      "date": "2026-12-18",
+      "start_time": "13:00",
+      "end_time": "21:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Bar Crawl",
+      "event_type_id": "bar-crawl",
+      "venue": "Maggie Mays Darkside",
+      "venue_id": "maggie-mays-darkside",
+      "directions_url": "https://maps.app.goo.gl/8BRZ4a1RciWj1bCq8",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/84e813b0-2e2a-45a1-bfd1-900cda5cfddc/MMD-December-18th-Xmas-Crawl.jpg",
+      "description": "",
+      "color": "rgb(151, 130, 65)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Darkside"
       ]
     },
     {
