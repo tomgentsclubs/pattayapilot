@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-02T00:00:38Z",
+    "generated_at": "2026-12-02T06:15:39Z",
     "source": "elfsight",
-    "total_events": 36
+    "total_events": 37
   },
   "event_types": [
     {
@@ -990,6 +990,32 @@
       "repeat_ends_date": null,
       "tags": [
         "The Brass House"
+      ]
+    },
+    {
+      "id": "76c8fbaa-7aab-4035-b36c-4b88f8cfbb1c",
+      "title": "Xmas Sale - 39b Beers - All Bars",
+      "date": "2026-12-16",
+      "start_time": "13:00",
+      "end_time": "04:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "",
+      "venue_id": "",
+      "directions_url": null,
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/9ba00455-9a59-4e56-82e7-cd329b1a5df7/Christmas-Sale-1080-x-1350.jpg",
+      "description": "",
+      "color": "rgb(15, 87, 28)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "All Bars"
       ]
     },
     {
