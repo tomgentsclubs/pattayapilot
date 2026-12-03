@@ -93,8 +93,8 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
 .btn{display:inline-flex;align-items:center;gap:.45rem;font-weight:800;font-size:.9rem;text-decoration:none;border-radius:999px;padding:.6rem 1rem;border:1px solid transparent;cursor:pointer;font-family:var(--body)}
 .btn-gold{background:var(--gold);color:#1b1407}
 .btn-gold:hover{background:var(--gold-2)}
-.btn-ghost{border-color:var(--pine-2);color:var(--frost);background:transparent}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+.btn-ghost{border:1.5px solid var(--gold);color:var(--gold-2);background:rgba(228,185,97,.1);box-shadow:0 0 0 3px rgba(228,185,97,.08)}
+.btn-ghost:hover{background:var(--gold);color:#1b1407}
 .btn svg{width:16px;height:16px;flex:none}
 
 /* ADVENT STRIP */
@@ -141,7 +141,10 @@ section.chapter{padding-block:3.6rem 1rem}
 .venue{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem}
 .venue i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
 .venue small{font-weight:600;color:var(--muted)}
-.hours{font-size:.9rem;color:var(--muted)}
+.hours{display:inline-flex;align-items:center;gap:.45rem;align-self:flex-start;font-size:1rem;font-weight:800;color:var(--gold-2);background:rgba(228,185,97,.12);border:1px solid rgba(228,185,97,.45);border-radius:999px;padding:.32rem .8rem .32rem .6rem;font-variant-numeric:tabular-nums}
+.hours::before{content:"";width:16px;height:16px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f6dc9c' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat}
+.note-line{font-size:.82rem;color:var(--muted)}
+.xtimes{display:flex;flex-wrap:wrap;gap:.5rem}
 .perks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
 .perks li{display:flex;gap:.55rem;align-items:baseline;font-weight:600;font-size:.95rem}
 .perks li::before{content:"";width:7px;height:7px;flex:none;transform:translateY(-1px) rotate(45deg);background:var(--berry)}
@@ -164,7 +167,7 @@ section.chapter{padding-block:3.6rem 1rem}
 .bars a{display:flex;align-items:center;gap:.45rem;font-size:.84rem;font-weight:600;text-decoration:none;padding:.2rem 0;border-bottom:1px dotted var(--pine-2)}
 .bars a:hover{color:var(--gold-2)}
 .bars i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
-.bars em{font-style:normal;color:var(--muted);margin-left:auto;font-size:.76rem;white-space:nowrap}
+.bars em{font-style:normal;color:var(--gold-2);font-weight:700;margin-left:auto;font-size:.76rem;white-space:nowrap}
 .price{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
 .price b{font-family:var(--display);font-size:3.2rem;font-weight:900;color:var(--gold-2);line-height:1}
 .price s{color:var(--muted);font-size:1.05rem}
@@ -204,7 +207,7 @@ section.chapter{padding-block:3.6rem 1rem}
 .finale .poster{border-radius:18px;border:1px solid rgba(228,185,97,.6);box-shadow:0 30px 80px rgba(228,185,97,.15)}
 .finale h2{font-size:clamp(2.6rem,6.5vw,5rem);font-weight:900;letter-spacing:-.02em;margin:.5rem 0 .3rem}
 .finale h2 em{display:block;font-style:italic;font-weight:600;color:var(--gold);font-size:.55em;letter-spacing:0}
-.finale .meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:1rem 0;color:var(--muted);font-weight:600}
+.finale .meta{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin:1rem 0;color:var(--muted);font-weight:600}
 .finale .meta b{color:var(--frost)}
 .band{display:flex;flex-direction:column;gap:.5rem;margin:1.1rem 0 1.3rem;padding:0;list-style:none}
 .band li{display:flex;gap:.8rem;align-items:baseline;font-size:1.05rem;font-weight:700}
@@ -272,7 +275,8 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
   .venue{display:block}
   .venue i{display:inline-block;margin-right:.4rem;vertical-align:.05em}
   .venue small{display:block;padding-left:calc(10px + .4rem)}
-  .hours{font-size:.8rem}
+  .hours{font-size:.86rem;padding:.24rem .65rem .24rem .5rem}
+  .hours::before{width:14px;height:14px}
   .perks{gap:.15rem}
   .perks li{font-size:.82rem;gap:.45rem}
   .perks li::before{width:5px;height:5px}
@@ -501,6 +505,7 @@ document.getElementById("leadGrid").innerHTML = `
       <div class="when">Wednesday 16 December · One day only</div>
       <h3>Christmas Sale</h3>
       <div class="price"><b>39฿</b><s>was 90 baht</s></div>
+      <div class="hours">All day, all night</div>
       <div class="sale-line">Local beers in all 12 bars. Chang, Leo, Singha, Tiger and My Beer.</div>
     </div>
     <details class="barlist" id="saleBars">
@@ -548,18 +553,21 @@ function featureCard(ev){
     <div class="fbody">
       <div class="kicker"><span class="g">The big event</span><span>Friday 25 December</span></div>
       <h3>2 parties. 200+ ladies. <em>1 epic day.</em></h3>
+      <div class="xtimes"><span class="hours">Resort 1pm until Midnight</span><span class="hours">Darkside 1pm until 11pm</span></div>
       <div class="halves">
         <div class="half" style="--c:${COL["Maggie Mays Resort"]}">
           <h4>Xmas Pool Party</h4>
           <div class="venue" style="--c:${COL["Maggie Mays Resort"]}"><i></i>Maggie Mays Resort</div>
-          <div class="hours">1pm until Midnight · non-guests welcome</div>
+          <div class="hours">1pm until Midnight</div>
+          <div class="note-line">Non-guests welcome</div>
           <ul class="perks"><li>Live DJ all day</li><li>Wet t-shirt contests</li><li>Free Xmas BBQ</li></ul>
           <div class="actions">${mapBtn("Maggie Mays Resort")}</div>
         </div>
         <div class="half" style="--c:${COL["Maggie Mays Darkside"]}">
           <h4>Christmas Carvery</h4>
           <div class="venue" style="--c:${COL["Maggie Mays Darkside"]}"><i></i>Maggie Mays Darkside</div>
-          <div class="hours">1pm until 11pm · real grass beer garden</div>
+          <div class="hours">1pm until 11pm</div>
+          <div class="note-line">Real grass beer garden</div>
           <ul class="perks"><li>Free Xmas carvery*</li><li>Live band</li></ul>
           <div class="note">*When you buy 2 lady drinks</div>
           <div class="actions">${mapBtn("Maggie Mays Darkside")}</div>
@@ -583,7 +591,7 @@ document.getElementById("nyeWrap").innerHTML = `
   <div>
     <div class="eyebrow">The finale · Thursday 31 December</div>
     <h2>New Year's Eve <em>with 4th Dimension</em></h2>
-    <div class="meta"><span><b>Maggie Mays Jomtien</b>, Thappraya Road</span><span>Party starts <b>7pm till late</b></span><span class="status" data-status="nye" style="position:static"></span></div>
+    <div class="meta"><span><b>Maggie Mays Jomtien</b>, Thappraya Road</span><span class="hours" style="font-size:1.15rem">Party starts 7pm till late</span><span class="status" data-status="nye" style="position:static"></span></div>
     <ul class="band">
       <li><span>8pm</span>4th Dimension live until late</li>
       <li><span>Free</span>Buffet for everyone</li>
