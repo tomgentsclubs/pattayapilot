@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-06T11:45:37Z",
+    "generated_at": "2026-12-06T12:15:40Z",
     "source": "elfsight",
-    "total_events": 50
+    "total_events": 51
   },
   "event_types": [
     {
@@ -1406,6 +1406,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie's Mini"
+      ]
+    },
+    {
+      "id": "f9295577-daad-4580-9a7b-c0d45a866700",
+      "title": "New Years Eve Party",
+      "date": "2026-12-31",
+      "start_time": "19:00",
+      "end_time": "02:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Maggie Mays Jomtien",
+      "venue_id": "maggie-mays-jomtien",
+      "directions_url": "https://maps.app.goo.gl/gdV42oAnhfGfNwT56",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/76a2bd1b-254c-497c-9e45-0dc59fa8c8fd/MMJ-December-31st-New-Year.jpg",
+      "description": "",
+      "color": "rgb(163, 202, 255)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Jomtien"
       ]
     }
   ]
