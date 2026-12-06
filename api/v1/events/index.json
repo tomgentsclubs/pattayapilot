@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-06T00:00:38Z",
+    "generated_at": "2026-12-06T08:45:40Z",
     "source": "elfsight",
-    "total_events": 46
+    "total_events": 49
   },
   "event_types": [
     {
@@ -1279,6 +1279,32 @@
       ]
     },
     {
+      "id": "ced5b00f-8a8c-46f1-8b7f-a4a4db7dc3e9",
+      "title": "Bad Santa Party",
+      "date": "2026-12-28",
+      "start_time": "14:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "The Brass House",
+      "venue_id": "the-brass-house",
+      "directions_url": "https://maps.app.goo.gl/5hzcUcvMTmR5m3648",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/ebee8868-4040-4c2b-b2ce-bea1e8870d98/Brass-House-December-28th-Bad-Santa.jpg",
+      "description": "",
+      "color": "rgb(112, 32, 32)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "The Brass House"
+      ]
+    },
+    {
       "id": "7690521c-d2f0-466c-82da-2ff46e44fb51",
       "title": "Thai Tuesday",
       "date": "2026-12-29",
@@ -1302,6 +1328,58 @@
       "repeat_ends_date": null,
       "tags": [
         "The Camel Toe"
+      ]
+    },
+    {
+      "id": "4d8cc16d-04d7-4ee0-af39-ecee19ff7f59",
+      "title": "Sexy Santa Lingerie Party",
+      "date": "2026-12-29",
+      "start_time": "15:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Bradleys",
+      "venue_id": "bradleys",
+      "directions_url": "https://maps.app.goo.gl/PTsE4jd2ayi2RxDc8",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/c9ae27c8-15e0-46ef-9ccc-6b8e53fd12ed/Bradleys-December-29th-Sexy-Santa.jpg",
+      "description": "",
+      "color": "rgb(17, 17, 17)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Bradleys"
+      ]
+    },
+    {
+      "id": "9c58a4ad-5f99-475c-af28-384829e8c4c6",
+      "title": "NYE Warm Up Party",
+      "date": "2026-12-30",
+      "start_time": "13:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Maggie's Mini",
+      "venue_id": "maggie's-mini",
+      "directions_url": "https://maps.app.goo.gl/sNNTxmV7xmsskhVq5",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/cc789448-a68c-4c85-90d3-4971d7b07969/MM-Mini-December-30th-NY-Warm-Up.jpg",
+      "description": "",
+      "color": "rgb(247, 36, 182)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie's Mini"
       ]
     }
   ]
