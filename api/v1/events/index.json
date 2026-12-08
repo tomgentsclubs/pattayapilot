@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-08T00:00:38Z",
+    "generated_at": "2026-12-08T14:00:41Z",
     "source": "elfsight",
-    "total_events": 51
+    "total_events": 52
   },
   "event_types": [
     {
@@ -964,6 +964,32 @@
       "repeat_ends_date": null,
       "tags": [
         "All Bars"
+      ]
+    },
+    {
+      "id": "950fce9c-bdeb-4226-988a-7ec26e701d0e",
+      "title": "Coyote Dancer Party",
+      "date": "2026-12-16",
+      "start_time": "15:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Bradleys",
+      "venue_id": "bradleys",
+      "directions_url": "https://maps.app.goo.gl/PTsE4jd2ayi2RxDc8",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/f68804a2-7c52-4ab2-ae56-b7187b3f2236/Bradleys-December-16th-Coyote.jpg",
+      "description": "",
+      "color": "rgb(17, 17, 17)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Bradleys"
       ]
     },
     {
