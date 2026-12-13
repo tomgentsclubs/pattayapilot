@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-13T09:30:38Z",
+    "generated_at": "2026-12-13T09:45:36Z",
     "source": "elfsight",
-    "total_events": 50
+    "total_events": 51
   },
   "event_types": [
     {
@@ -1406,6 +1406,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie Mays Jomtien"
+      ]
+    },
+    {
+      "id": "3612ab12-7cdf-4501-8c4e-aa0d765c4c18",
+      "title": "Moki's Birthday Party",
+      "date": "2027-01-05",
+      "start_time": "13:00",
+      "end_time": "23:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "",
+      "event_type_id": "",
+      "venue": "The Camel Toe",
+      "venue_id": "the-camel-toe",
+      "directions_url": "https://maps.app.goo.gl/ojWc2NzYTjcf8bNs6",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/d7d2589e-72dd-4d39-9f8a-57f6600d1b02/Camel-Toe-January-5th-Moki.jpg",
+      "description": "",
+      "color": "rgb(255, 235, 0)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "The Camel Toe"
       ]
     }
   ]
