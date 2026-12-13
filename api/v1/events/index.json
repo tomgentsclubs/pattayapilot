@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-13T08:30:42Z",
+    "generated_at": "2026-12-13T09:30:38Z",
     "source": "elfsight",
-    "total_events": 49
+    "total_events": 50
   },
   "event_types": [
     {
@@ -1042,6 +1042,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie Mays Jomtien"
+      ]
+    },
+    {
+      "id": "2b1ac9bd-da9d-4bfc-bd84-e8286281cb0c",
+      "title": "Som, Duen & Pan's Birthday",
+      "date": "2026-12-22",
+      "start_time": "18:00",
+      "end_time": "04:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Girl Party",
+      "event_type_id": "girl-party",
+      "venue": "Club Fate",
+      "venue_id": "club-fate",
+      "directions_url": "https://maps.app.goo.gl/apvSxup84vXGNkfP9",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/559c1d50-c722-4167-b41d-f3ba4d791051/Club-Fate-December-22nd-Som-Duen-Pan.jpg",
+      "description": "",
+      "color": "rgb(103, 44, 184)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Club Fate"
       ]
     },
     {
