@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-13T00:00:38Z",
+    "generated_at": "2026-12-13T08:30:42Z",
     "source": "elfsight",
-    "total_events": 47
+    "total_events": 49
   },
   "event_types": [
     {
@@ -837,32 +837,6 @@
       ]
     },
     {
-      "id": "950fce9c-bdeb-4226-988a-7ec26e701d0e",
-      "title": "Coyote Dancer Party",
-      "date": "2026-12-16",
-      "start_time": "15:00",
-      "end_time": "23:59",
-      "is_all_day": false,
-      "timezone": "Asia/Bangkok",
-      "event_type": "Themed Party",
-      "event_type_id": "themed-party",
-      "venue": "Bradleys",
-      "venue_id": "bradleys",
-      "directions_url": "https://maps.app.goo.gl/PTsE4jd2ayi2RxDc8",
-      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/f68804a2-7c52-4ab2-ae56-b7187b3f2236/Bradleys-December-16th-Coyote.jpg",
-      "description": "",
-      "color": "rgb(17, 17, 17)",
-      "button_link": null,
-      "button_text": null,
-      "recurring": false,
-      "recurrence_rule": null,
-      "repeat_ends": null,
-      "repeat_ends_date": null,
-      "tags": [
-        "Bradleys"
-      ]
-    },
-    {
       "id": "0df6645c-54d4-4b53-8403-9f667adf73ef",
       "title": "A Christmas Bar Crawl",
       "date": "2026-12-18",
@@ -964,6 +938,58 @@
       "repeat_ends_date": null,
       "tags": [
         "Free Willy"
+      ]
+    },
+    {
+      "id": "950fce9c-bdeb-4226-988a-7ec26e701d0e",
+      "title": "Coyote Dancer Party",
+      "date": "2026-12-20",
+      "start_time": "15:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Bradleys",
+      "venue_id": "bradleys",
+      "directions_url": "https://maps.app.goo.gl/PTsE4jd2ayi2RxDc8",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/f68804a2-7c52-4ab2-ae56-b7187b3f2236/Bradleys-December-16th-Coyote.jpg",
+      "description": "",
+      "color": "rgb(17, 17, 17)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Bradleys"
+      ]
+    },
+    {
+      "id": "33ada12a-9f44-4e94-abd3-6958f33cb7b6",
+      "title": "Fang, Bow & Donut's Birthday",
+      "date": "2026-12-21",
+      "start_time": "13:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Girl Party",
+      "event_type_id": "girl-party",
+      "venue": "Maggie Mays Resort",
+      "venue_id": "maggie-mays-resort",
+      "directions_url": "https://maps.app.goo.gl/KcAQgya5Jijp4EacA",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/ff430ea7-d628-4795-a503-416ab10ad385/MMR-December-21st-Fang-Bow-Donut-2.jpg",
+      "description": "",
+      "color": "rgb(153, 229, 227)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Resort"
       ]
     },
     {
@@ -1198,6 +1224,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Buzzin Lounge"
+      ]
+    },
+    {
+      "id": "e333f8ef-349f-4262-886c-fe653d674e07",
+      "title": "Michelle's Birthday Party",
+      "date": "2026-12-28",
+      "start_time": "13:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Girl Party",
+      "event_type_id": "girl-party",
+      "venue": "Maggie Mays Jomtien",
+      "venue_id": "maggie-mays-jomtien",
+      "directions_url": "https://maps.app.goo.gl/gdV42oAnhfGfNwT56",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/000256d2-0b8b-4565-ab55-4fd4bf2fe044/MMJ-December-28th-Michelle-2.jpg",
+      "description": "",
+      "color": "rgb(163, 202, 255)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Jomtien"
       ]
     },
     {
