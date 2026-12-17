@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-17T00:00:38Z",
+    "generated_at": "2026-12-17T09:00:41Z",
     "source": "elfsight",
-    "total_events": 49
+    "total_events": 50
   },
   "event_types": [
     {
@@ -1328,6 +1328,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie's Mini"
+      ]
+    },
+    {
+      "id": "d5853b56-935e-4338-a50b-0731c7fc4eeb",
+      "title": "NYE Party",
+      "date": "2026-12-31",
+      "start_time": "14:00",
+      "end_time": "02:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "Free Willy",
+      "venue_id": "free-willy",
+      "directions_url": "https://maps.app.goo.gl/ET1BkkdgL9RusdeDA",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/3b00a940-14c5-4615-9186-57552255e81c/Free-Willy-December-31st-NYE-1-.jpg",
+      "description": "",
+      "color": "rgb(17, 85, 178)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Free Willy"
       ]
     },
     {
