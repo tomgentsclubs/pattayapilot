@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-20T08:15:54Z",
+    "generated_at": "2026-12-20T09:15:50Z",
     "source": "elfsight",
-    "total_events": 48
+    "total_events": 49
   },
   "event_types": [
     {
@@ -1354,6 +1354,32 @@
       "repeat_ends_date": null,
       "tags": [
         "The Camel Toe"
+      ]
+    },
+    {
+      "id": "9aa59cd4-d785-48f4-8ce4-dc3c8601afe0",
+      "title": "Snack & Kaowpoan's Birthday",
+      "date": "2027-01-11",
+      "start_time": "13:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Girl Party",
+      "event_type_id": "girl-party",
+      "venue": "Maggie Mays Jomtien",
+      "venue_id": "maggie-mays-jomtien",
+      "directions_url": "https://maps.app.goo.gl/gdV42oAnhfGfNwT56",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/2180beba-7285-4b70-965d-f0231bd80788/MMJ-January-11th-Snack-Kaowpoan.jpg",
+      "description": "",
+      "color": "rgb(163, 202, 255)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Jomtien"
       ]
     }
   ]
