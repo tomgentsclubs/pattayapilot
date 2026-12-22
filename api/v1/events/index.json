@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-21T11:30:43Z",
+    "generated_at": "2026-12-22T15:45:42Z",
     "source": "elfsight",
     "total_events": 50
   },
@@ -121,7 +121,7 @@
       "venue": "The Camel Toe",
       "venue_id": "the-camel-toe",
       "directions_url": "https://maps.app.goo.gl/ojWc2NzYTjcf8bNs6",
-      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/c2cabfcb-593c-4a9b-95de-b62b282a509e/Lasagne-Thursday.png",
+      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/bcb429eb-ec87-482d-b8ce-dd787353e5e1/6928.jpg",
       "description": "Free Lasagne at The Camel Toe every Thursday when you buy a Lady Drink. Doors open 1pm, Lasagne served until 9pm Map Location: https://maps.app.goo.gl/Q6fye9HGkxFgrQGU9",
       "color": "rgb(255, 235, 0)",
       "button_link": null,
