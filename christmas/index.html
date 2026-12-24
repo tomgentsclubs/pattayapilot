@@ -73,23 +73,11 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.05}
 .hero{padding-top:1.6rem;padding-bottom:2.6rem;
   background:radial-gradient(1100px 420px at 50% 75%, rgba(228,185,97,.14), transparent 65%),
              radial-gradient(700px 400px at 90% 110%, rgba(195,38,61,.22), transparent 60%)}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:2.5rem;align-items:end}
-.hero h1{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:900;letter-spacing:-.02em;margin-top:.6rem}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:900;letter-spacing:-.02em;margin-top:.6rem}
 .hero h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 .hero p.lede{max-width:56ch;color:var(--muted);font-size:1.08rem;margin:1rem 0 0}
-.runline{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
-.runline span{font-size:.82rem;font-weight:700;padding:.38rem .75rem;border-radius:999px;border:1px solid var(--pine-2);background:rgba(20,42,36,.7)}
-.runline span b{color:var(--gold)}
-.next{background:linear-gradient(160deg,var(--pine),#0f211c);border:1px solid rgba(228,185,97,.35);border-radius:18px;padding:1.4rem 1.4rem 1.2rem;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.next .eyebrow{display:flex;align-items:center;gap:.5rem}
 .live-dot{width:8px;height:8px;border-radius:50%;background:var(--berry);box-shadow:0 0 0 0 rgba(195,38,61,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(195,38,61,0)}100%{box-shadow:0 0 0 0 rgba(195,38,61,0)}}
-.next h2{font-size:1.6rem;margin:.55rem 0 .2rem}
-.next .where{color:var(--muted);font-size:.95rem}
-.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin:1.1rem 0 1rem}
-.clock div{background:rgba(12,23,20,.75);border:1px solid var(--pine-2);border-radius:12px;padding:.55rem .3rem;text-align:center}
-.clock b{display:block;font-family:var(--display);font-size:1.9rem;font-weight:700;color:var(--gold-2);font-variant-numeric:tabular-nums;line-height:1.1}
-.clock small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;gap:.45rem;font-weight:800;font-size:.9rem;text-decoration:none;border-radius:999px;padding:.6rem 1rem;border:1px solid transparent;cursor:pointer;font-family:var(--body)}
 .btn-gold{background:var(--gold);color:#1b1407}
 .btn-gold:hover{background:var(--gold-2)}
@@ -177,8 +165,10 @@ section.chapter{padding-block:3.6rem 1rem}
   background:linear-gradient(120deg, rgba(42,167,224,.22), transparent 45%), linear-gradient(300deg, rgba(150,30,45,.45), transparent 50%), #0f1f1a;
   display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);margin-block:.8rem}
 .feature::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg, transparent 0 22px, rgba(228,185,97,.04) 22px 24px)}
-.feature{align-items:start}
-.feature .fbody{position:relative;z-index:1;padding:2rem 2rem 1.8rem;display:flex;flex-direction:column;gap:1rem}
+.feature{align-items:start;grid-template-areas:"poster head" "poster body";grid-template-rows:auto 1fr}
+.fposter{grid-area:poster;position:relative;z-index:1}
+.feature .fhead{grid-area:head;position:relative;z-index:1;padding:2rem 2rem 0;display:flex;flex-direction:column;gap:1rem}
+.feature .fbody{grid-area:body;position:relative;z-index:1;padding:1rem 2rem 1.8rem;display:flex;flex-direction:column;gap:1rem}
 .feature .kicker{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .feature .kicker span{font-weight:800;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;background:var(--berry);color:#fff}
 .feature .kicker span.g{background:var(--gold);color:#1b1407}
@@ -220,11 +210,39 @@ footer a{color:var(--gold-2)}
 .foot-links{display:flex;flex-wrap:wrap;gap:.6rem}
 .foot-links a{display:inline-flex;align-items:center;font-weight:800;text-decoration:none;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(228,185,97,.5)}
 .foot-links a:hover{background:rgba(228,185,97,.12)}
-/* finished parties stay on the page, dimmed (never black and white, real people are on the posters) */
-.card.is-past,.feature.is-past{opacity:.5;transition:opacity .3s}
-.card.is-past:hover,.feature.is-past:hover{opacity:.85}
+/* finished parties fold away at the bottom of the page */
 .card.is-past .actions,.feature.is-past .actions{display:none}
 .status.done{background:#2a3733;color:#cfd9d4;border:1px solid #3d4d48}
+
+.missed{padding-block:1.6rem 2.2rem}
+#missedBox>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.2rem;border:1px solid var(--pine-2);border-radius:14px;background:var(--pine);font-weight:800;color:var(--gold-2)}
+#missedBox>summary::-webkit-details-marker{display:none}
+#missedBox>summary::after{content:"+";font-size:1.4rem;line-height:1}
+#missedBox[open]>summary::after{content:"\2212"}
+#missedBox[open]>summary{margin-bottom:1.2rem}
+.missed .lead{margin-bottom:1.2rem}
+
+/* SPOTLIGHT. The next big party, straight under the logo */
+.spotlight{position:relative;z-index:1;padding-block:1.2rem 1.6rem;background:radial-gradient(900px 420px at 50% 30%, rgba(228,185,97,.14), transparent 65%)}
+.spot-top{display:flex;align-items:center;gap:.7rem;margin-bottom:.8rem;font-weight:700;color:var(--gold-2)}
+.spot-top b{font-size:.95rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--berry);color:#fff;padding:.35rem .9rem;border-radius:999px}
+.spot-top span:empty{display:none}
+#spotSlot .feature,#spotSlot .card{margin:0}
+#spotSlot .daytag,#spotSlot .status,#alsoSlot .status{display:none}
+#spotSlot .card{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);border-color:rgba(228,185,97,.55);border-radius:22px;align-items:center}
+#spotSlot .card:hover{transform:none}
+#spotSlot .card .body{padding:2rem;gap:1rem}
+#spotSlot .card h3{font-size:clamp(2.1rem,4.6vw,3.5rem);font-weight:900}
+#spotSlot .band li span{flex:none}
+#spotSlot .finale{margin:0;border-radius:22px;padding-block:2.4rem;border:1px solid rgba(228,185,97,.55)}
+.also-head{font-size:1.5rem;margin:1.6rem 0 .8rem}
+.also{display:grid;gap:1rem}
+.also .card{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:start}
+.closed{padding:.75rem 1rem;border-radius:12px;background:rgba(228,185,97,.12);border:1px solid rgba(228,185,97,.45);font-size:.95rem;line-height:1.45}
+.closed b{display:block;color:var(--gold-2)}
+.closed a{font-weight:700}
+.thanks{padding:2rem;border-radius:22px;border:1px solid rgba(228,185,97,.55);background:var(--pine);text-align:center}
+.thanks h3{font-size:2rem;margin-bottom:1rem}
 
 dialog{border:0;padding:0;background:transparent;max-width:min(92vw,560px);max-height:92vh}
 dialog::backdrop{background:rgba(4,8,7,.88)}
@@ -232,9 +250,10 @@ dialog img{display:block;width:100%;height:auto;max-height:86vh;object-fit:conta
 dialog .close{position:absolute;top:.5rem;right:.5rem}
 
 @media (max-width:980px){
-  .hero .wrap,.lead,.finale .wrap{grid-template-columns:1fr}
+  .lead,.finale .wrap{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .feature{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr;grid-template-areas:"head" "poster" "body";grid-template-rows:auto}
+  .feature .fhead{padding:1.2rem 1.2rem 1rem}
   .bars{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:699px){
@@ -244,18 +263,8 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
   body{font-size:15px}
   html{scroll-padding-top:70px}
   .hero{padding-top:calc(env(safe-area-inset-top,0px) + 1.6rem);padding-bottom:1.4rem}
-  .hero .wrap{gap:1.2rem}
-  .hero h1{font-size:2.5rem}
+  .hero h1{font-size:2.1rem}
   .hero p.lede{font-size:.98rem;margin-top:.7rem}
-  .runline{display:none}
-  .next{padding:1rem 1rem .9rem;border-radius:14px}
-  .next h2{font-size:1.3rem;margin:.4rem 0 .1rem}
-  .next .where{font-size:.85rem}
-  .clock{margin:.8rem 0 .8rem;gap:.4rem}
-  .clock div{padding:.4rem .2rem;border-radius:10px}
-  .clock b{font-size:1.45rem}
-  .clock small{font-size:.6rem}
-  .next .btn{width:100%;justify-content:center}
   .days a{width:50px}
   .days a b{font-size:1.15rem}
   section.chapter{padding-block:2.2rem .4rem}
@@ -292,7 +301,23 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
   .teaser{min-height:0;padding:1.2rem}
   .teaser h3{font-size:1.4rem}
   .feature{grid-template-columns:1fr;border-radius:16px;margin-block:.4rem}
-  .feature>.poster{max-width:100%}
+  .feature .fhead{padding:.9rem 1rem .8rem;gap:.55rem}
+  .feature .xtimes{display:none}
+  .brand-logo img{width:112px}
+  .spotlight{padding-block:.5rem 1rem}
+  .spot-top{margin-bottom:.6rem;font-size:.92rem}
+  .spot-top b{font-size:.82rem;padding:.28rem .75rem}
+  #spotSlot .card{grid-template-columns:1fr;grid-template-areas:"poster" "body";border-radius:16px}
+  #spotSlot .card>.poster{border-radius:0}
+  #spotSlot .card .body{padding:1.1rem 1rem 1.2rem;gap:.7rem}
+  #spotSlot .card h3{font-size:1.75rem}
+  #spotSlot .card .hours{font-size:1rem}
+  #spotSlot .card .perks li{font-size:.95rem}
+  .also-head{font-size:1.3rem;margin:1.2rem 0 .6rem}
+  .also .card{grid-template-columns:38% minmax(0,1fr)}
+  .closed{font-size:.88rem}
+  .missed{padding-block:1rem 1.4rem}
+  .missed .lead{margin-bottom:.8rem}
   .feature .fbody{padding:1rem;gap:.75rem}
   .feature h3{font-size:1.75rem}
   .halves{grid-template-columns:1fr;gap:.6rem}
@@ -336,32 +361,22 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
 <div class="brand">
   <a href="https://gentsclubs.com" target="_blank" rel="noopener" class="brand-logo"><img src="gentsclubs-logo-white.png" alt="GentsClubs.com" width="366" height="288"></a>
 </div>
+<!-- The party that matters most right now. Filled by arrange() in the script below -->
+<section class="spotlight" id="spotlight" aria-label="The next big party">
+  <div class="wrap">
+    <div class="spot-top" id="spotTop"><span class="live-dot" id="spotDot" hidden></span><b id="spotLabel">The big event</b><span id="spotCount"></span></div>
+    <div id="spotSlot"></div>
+    <div id="alsoWrap" hidden>
+      <h2 class="also-head" id="alsoHead">Tonight</h2>
+      <div class="also" id="alsoSlot"></div>
+    </div>
+  </div>
+</section>
+
 <header class="hero">
   <div class="wrap">
-    <div>
-      <div class="eyebrow">Gents Clubs · Pattaya · December 2026</div>
-      <h1>Christmas at <em>Gents Clubs</em></h1>
-      <p class="lede">Sixteen days of parties across our bars. It kicks off with 39 baht beers in every bar and a free Christmas bar crawl. Then the 12 Days of Christmas bring one free party a night, with 200+ ladies on Christmas Day. It all ends with a live band, a free buffet and free bubbly at Midnight at Maggie Mays Jomtien for New Year's Eve.</p>
-      <div class="runline">
-        <span><b>16 Dec</b> Christmas Sale</span>
-        <span><b>18 Dec</b> Bar Crawl</span>
-        <span><b>19 to 30 Dec</b> 12 Days of Christmas</span>
-        <span><b>25 Dec</b> The Big Event</span>
-        <span><b>31 Dec</b> New Year's Eve</span>
-      </div>
-    </div>
-    <aside class="next" aria-live="polite">
-      <div class="eyebrow"><span class="live-dot" id="nextDot" hidden></span><span id="nextLabel">Next party</span></div>
-      <h2 id="nextTitle">Christmas Sale</h2>
-      <div class="where" id="nextWhere">All 12 bars · Wednesday 16 December</div>
-      <div class="clock" id="clock">
-        <div><b id="cd-d">00</b><small>Days</small></div>
-        <div><b id="cd-h">00</b><small>Hours</small></div>
-        <div><b id="cd-m">00</b><small>Mins</small></div>
-        <div><b id="cd-s">00</b><small>Secs</small></div>
-      </div>
-      <a class="btn btn-gold" id="nextLink" href="#sale">See the details</a>
-    </aside>
+    <h1>Christmas at <em>Gents Clubs</em></h1>
+    <p class="lede">A different bar throws the party each day, right through to New Year's Eve.</p>
   </div>
 </header>
 
@@ -370,31 +385,31 @@ dialog .close{position:absolute;top:.5rem;right:.5rem}
 </nav>
 
 <main>
-  <section class="chapter" id="lead-in">
-    <div class="wrap">
-      <div class="chap-head">
-        <div class="num">I</div>
-        <h2>The warm up</h2>
-        <p>Two big days to get the season going. Cheap beers in every bar, then the biggest free bar crawl of the year.</p>
-      </div>
-      <div class="lead" id="leadGrid"></div>
-    </div>
-  </section>
-
   <section class="chapter" id="twelve-days">
     <div class="wrap">
       <div class="chap-head">
-        <div class="num">II</div>
-        <h2>The 12 Days of Christmas</h2>
-        <p>Twelve nights, twelve parties, a different bar every night from Saturday 19 to Wednesday 30 December. Every party has free food, its own Christmas shots and free mince pies.</p>
+        <h2>Still to come</h2>
       </div>
       <div class="grid" id="daysGrid"></div>
     </div>
   </section>
 
+  <div id="nyeHome">
   <section class="finale" id="nye">
     <canvas id="sparks" aria-hidden="true"></canvas>
     <div class="wrap" id="nyeWrap"></div>
+  </section>
+  </div>
+
+  <!-- finished parties drop in here by themselves -->
+  <section class="missed" id="missed" hidden>
+    <div class="wrap">
+      <details id="missedBox">
+        <summary>See the parties you missed</summary>
+        <div class="lead" id="missedLead"></div>
+        <div class="grid" id="missedGrid"></div>
+      </details>
+    </div>
   </section>
 </main>
 
@@ -497,7 +512,7 @@ function whenText(ev){ return ev.when || `${DOW[ev.short]} ${ev.d} December`; }
 
 // ---------- LEAD-IN ----------
 const sale = EVENTS[0], crawl = EVENTS[1];
-document.getElementById("leadGrid").innerHTML = `
+document.getElementById("missedLead").innerHTML = `
   <article class="card wide" id="sale">
     <span class="status" data-status="sale"></span>
     ${posterBlock(sale)}
@@ -547,13 +562,17 @@ function dayCard(ev){
   </article>`;
 }
 function featureCard(ev){
+  const go = v => `<a href="${MAP[v]}" target="_blank" rel="noopener">${esc(v)}</a>`;
   return `<article class="feature" id="${ev.id}">
-    <span class="daytag">Day 7</span><span class="status" data-status="${ev.id}"></span>
-    ${posterBlock(ev, "2 parties. 200+ ladies. 1 epic day.")}
-    <div class="fbody">
-      <div class="kicker"><span class="g">The big event</span><span>Friday 25 December</span></div>
+    <div class="fhead">
+      <div class="kicker"><span class="g">Christmas Day</span><span>Friday 25 December</span></div>
       <h3>2 parties. 200+ ladies. <em>1 epic day.</em></h3>
       <div class="xtimes"><span class="hours">Resort 1pm until Midnight</span><span class="hours">Darkside 1pm until 11pm</span></div>
+    </div>
+    <div class="fposter"><span class="daytag">Day 7</span><span class="status" data-status="${ev.id}"></span>${posterBlock(ev, "2 parties. 200+ ladies. 1 epic day.")}</div>
+    <div class="fbody">
+      <div class="shuttle">${ICON.bus}<span>Free shuttle between both parties all day. Last run to Club Fate at 8pm</span></div>
+      <div class="closed"><b>Our other bars are closed on Christmas Day</b>Except for the after party. ${go("Club Fate")} and ${go("Maggie Mays Beer Bar")} are open 6pm until 4am.</div>
       <div class="halves">
         <div class="half" style="--c:${COL["Maggie Mays Resort"]}">
           <h4>Xmas Pool Party</h4>
@@ -568,21 +587,19 @@ function featureCard(ev){
           <div class="venue" style="--c:${COL["Maggie Mays Darkside"]}"><i></i>Maggie Mays Darkside</div>
           <div class="hours">1pm until 11pm</div>
           <div class="note-line">Real grass beer garden</div>
-          <ul class="perks"><li>Free Xmas carvery*</li><li>Live band</li></ul>
+          <ul class="perks"><li>Free Xmas carvery* from 3pm</li><li>Live band 4pm to 10pm</li></ul>
           <div class="note">*When you buy 2 lady drinks</div>
           <div class="actions">${mapBtn("Maggie Mays Darkside")}</div>
         </div>
       </div>
-      <div class="shuttle">${ICON.bus}Free shuttle between both parties all day</div>
       <span class="pie">${ICON.pie}Free mince pies at both</span>
-      <div class="after">Still going? <b>Club Fate</b> and <b>Maggie Mays Beer Bar</b> open 6pm until 4am as the after party. Every other bar is closed on Christmas Day.</div>
     </div>
   </article>`;
 }
 const days = EVENTS.filter(e => e.day);
 document.getElementById("daysGrid").innerHTML =
   days.map(e => e.day === 7 ? featureCard(e) : dayCard(e)).join("") +
-  `<a class="teaser" href="#nye"><span class="eyebrow">And then</span><h3>New Year's Eve at Maggie Mays Jomtien</h3><p>4th Dimension live from 8pm, a free buffet and free bubbly at Midnight.</p><span class="btn btn-gold">See the finale</span></a>`;
+  `<a class="teaser" id="nyeTeaser" href="#nye"><span class="eyebrow">And then</span><h3>New Year's Eve at Maggie Mays Jomtien</h3><p>4th Dimension live from 8pm, a free buffet and free bubbly at Midnight.</p><span class="btn btn-gold">See the finale</span></a>`;
 
 // ---------- NYE ----------
 const nye = EVENTS[EVENTS.length-1];
@@ -613,45 +630,73 @@ document.getElementById("days").innerHTML = stripItems.map(i =>
 // ---------- TIME (Pattaya, UTC+7) ----------
 const T = (d,h) => Date.UTC(2026, 11, d, h - 7, 0, 0);
 function phase(ev, now){ const s=T(ev.d,ev.s), e=T(ev.d,ev.e); return now<s?"soon":now<e?"live":"done"; }
+const $ = id => document.getElementById(id);
+const node = {}; EVENTS.forEach(ev => node[ev.id] = $(ev.id));
+
+// Christmas Day holds the top spot until it finishes, then the next party takes over
+function pickSpot(now){
+  const xmas = EVENTS.find(e => e.id === "day7");
+  return phase(xmas, now) !== "done" ? xmas : EVENTS.find(e => phase(e, now) !== "done");
+}
+// Moves each party to where it belongs. Only runs when something starts, ends or the top spot changes
+let layout = "";
+function arrange(now, spot){
+  const key = (spot ? spot.id : "none") + EVENTS.map(e => phase(e, now)[0]).join("");
+  if (key === layout) return; layout = key;
+  const slot = $("spotSlot"), also = $("alsoSlot"), grid = $("daysGrid"), teaser = $("nyeTeaser");
+  if (!spot && !slot.querySelector(".thanks")) slot.innerHTML = '<div class="thanks"><h3>Thanks for a great Christmas</h3><a class="btn btn-gold" href="/events/">See what\'s on next</a></div>';
+  let nAlso = 0, nGrid = 0, nMissed = 0;
+  EVENTS.forEach(ev => {
+    const el = node[ev.id], done = phase(ev, now) === "done";
+    el.classList.toggle("is-past", done);
+    if (ev === spot) slot.appendChild(el);
+    else if (ev.id === "nye") $("nyeHome").appendChild(el);
+    else if (done){ $(ev.day ? "missedGrid" : "missedLead").appendChild(el); nMissed++; }
+    else if (spot && ev.d < spot.d){ also.appendChild(el); nAlso++; }
+    else { grid.insertBefore(el, teaser); nGrid++; }
+  });
+  if (!spot){ $("nyeHome").hidden = true; document.querySelector(".hero").hidden = true; document.querySelector("nav.strip").hidden = true; }
+  $("alsoWrap").hidden = !nAlso;
+  $("twelve-days").hidden = !nGrid;
+  $("missed").hidden = !nMissed;
+}
+function countText(ms){
+  const m = Math.max(1, Math.ceil(ms/60000)), d = Math.floor(m/1440), h = Math.floor(m%1440/60), n = m%60;
+  return [d && d+(d>1?" days":" day"), h && h+(h>1?" hours":" hour"), !d && n && n+(n>1?" mins":" min")].filter(Boolean).join(" ");
+}
+function set(id, t){ const el = $(id); if (el.textContent !== t) el.textContent = t; }
 function tick(){
   const now = Date.now();
   const nowP = new Date(now + 7*3600e3); // Pattaya wall clock in UTC fields
   const todayP = nowP.getUTCFullYear()===2026 && nowP.getUTCMonth()===11 ? nowP.getUTCDate() : 0;
-  let nextEv = null;
+  const spot = pickSpot(now);
+  arrange(now, spot);
   EVENTS.forEach(ev => {
     const p = phase(ev, now);
     document.querySelectorAll(`[data-status="${ev.id}"]`).forEach(el => {
       el.classList.toggle("done", p==="done");
-      el.textContent = p==="live" ? "On now" : p==="done" ? "Finished" : (ev.d===todayP ? "Today" : ev.d===todayP+1 ? "Tomorrow" : "");
+      const t = p==="live" ? "On now" : p==="done" ? "Finished" : (ev.d===todayP ? "Today" : ev.d===todayP+1 ? "Tomorrow" : "");
+      if (el.textContent !== t) el.textContent = t;
     });
-    const card = document.getElementById(ev.id);
-    if (card && ev.id !== "nye") card.classList.toggle("is-past", p==="done");
     const a = document.querySelector(`#days a[data-id="${ev.id}"]`);
     if (a){ a.classList.toggle("past", p==="done"); a.classList.toggle("today", ev.d===todayP); }
-    if (!nextEv && p!=="done") nextEv = ev;
   });
-  const label = document.getElementById("nextLabel"), dot = document.getElementById("nextDot");
-  if (!nextEv){
-    label.textContent = "See you in 2027";
-    document.getElementById("nextTitle").textContent = "Thanks for a great Christmas";
-    document.getElementById("nextWhere").textContent = "Every party on the Events Calendar";
-    document.getElementById("clock").hidden = true; dot.hidden = true; return;
-  }
-  const live = phase(nextEv, now) === "live";
-  const target = live ? T(nextEv.d, nextEv.e) : T(nextEv.d, nextEv.s);
-  label.textContent = live ? "On now · ends in" : "Next party starts in";
-  dot.hidden = !live;
-  document.getElementById("nextTitle").textContent = nextEv.title;
-  document.getElementById("nextWhere").textContent = `${nextEv.venue} · ${whenText(nextEv)}`;
-  const link = document.getElementById("nextLink"); link.href = "#" + nextEv.id;
-  let diff = Math.max(0, Math.floor((target - now)/1000));
-  const pad = n => String(n).padStart(2,"0");
-  document.getElementById("cd-d").textContent = pad(Math.floor(diff/86400)); diff%=86400;
-  document.getElementById("cd-h").textContent = pad(Math.floor(diff/3600)); diff%=3600;
-  document.getElementById("cd-m").textContent = pad(Math.floor(diff/60));
-  document.getElementById("cd-s").textContent = pad(diff%60);
+  $("spotTop").hidden = !spot;
+  if (!spot) return;
+  const live = phase(spot, now) === "live";
+  $("spotDot").hidden = !live;
+  set("spotLabel", live ? "On now" : spot.d===todayP ? "Today" : spot.d===todayP+1 ? "Tomorrow" : "Next party");
+  set("spotCount", live ? "" : "Starts in " + countText(T(spot.d, spot.s) - now));
+  const early = EVENTS.find(e => phase(e, now) !== "done" && e.d < spot.d);
+  if (early) set("alsoHead", phase(early, now)==="live" ? "On right now" : early.d===todayP ? "Tonight" : "Before that");
 }
 tick(); setInterval(tick, 1000);
+
+// open the date strip on today, and open the missed parties if someone picks a finished date
+{ const t = document.querySelector("#days a.today") || document.querySelector("#days a:not(.past)"); if (t) t.parentElement.scrollLeft = t.offsetLeft - t.parentElement.offsetLeft; }
+function reveal(id){ const el = id && document.getElementById(id); if (el && el.closest("#missedBox")) $("missedBox").open = true; return el; }
+document.getElementById("days").addEventListener("click", e => { const a = e.target.closest("a"); if (a) reveal(a.dataset.id); });
+{ const el = reveal(location.hash.slice(1)); if (el) el.scrollIntoView(); }
 
 // highlight the strip chip for the section in view
 const chips = [...document.querySelectorAll("#days a")];
@@ -659,7 +704,7 @@ const io = new IntersectionObserver(entries => {
   entries.forEach(en => { if (en.isIntersecting){
     chips.forEach(c => c.classList.toggle("on", c.dataset.id === en.target.id));
     const c = chips.find(c => c.dataset.id === en.target.id);
-    if (c){ const box = c.parentElement; box.scrollTo({left: c.offsetLeft - box.clientWidth/2 + c.clientWidth/2, behavior:"smooth"}); }
+    if (c && scrollY > 80){ const box = c.parentElement; box.scrollTo({left: c.offsetLeft - box.clientWidth/2 + c.clientWidth/2, behavior:"smooth"}); }
   }});
 }, {rootMargin:"-45% 0px -50% 0px"});
 stripItems.forEach(i => { const el = document.getElementById(i.id); if (el) io.observe(el); });
