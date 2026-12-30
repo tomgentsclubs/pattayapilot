@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-30T11:00:44Z",
+    "generated_at": "2026-12-30T13:15:42Z",
     "source": "elfsight",
-    "total_events": 43
+    "total_events": 44
   },
   "event_types": [
     {
@@ -1224,6 +1224,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Free Willy"
+      ]
+    },
+    {
+      "id": "b5296c52-c9ae-4944-a82e-9b36f188a5d0",
+      "title": "Thai Tuesday",
+      "date": "2027-01-26",
+      "start_time": "13:00",
+      "end_time": "23:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Themed Party",
+      "event_type_id": "themed-party",
+      "venue": "The Camel Toe",
+      "venue_id": "the-camel-toe",
+      "directions_url": "https://maps.app.goo.gl/ojWc2NzYTjcf8bNs6",
+      "image_url": "https://lh3.googleusercontent.com/d/1PZDxfJz3C4btegUuc-E2f4PQ0T1hmX5S",
+      "description": "",
+      "color": "rgb(255, 235, 0)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "The Camel Toe"
       ]
     }
   ]
