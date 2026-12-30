@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-30T09:45:42Z",
+    "generated_at": "2026-12-30T11:00:44Z",
     "source": "elfsight",
-    "total_events": 42
+    "total_events": 43
   },
   "event_types": [
     {
@@ -1068,6 +1068,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie Mays Jomtien"
+      ]
+    },
+    {
+      "id": "e6338117-62a9-4122-a4b8-ea44d7833557",
+      "title": "Pool Party",
+      "date": "2027-01-02",
+      "start_time": "13:00",
+      "end_time": "23:59",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Pool Party",
+      "event_type_id": "pool-party",
+      "venue": "Maggie Mays Resort",
+      "venue_id": "maggie-mays-resort",
+      "directions_url": "https://maps.app.goo.gl/KcAQgya5Jijp4EacA",
+      "image_url": "https://lh3.googleusercontent.com/d/165269-rsWbkN5rfuTqS81u_zAn4J2qfy",
+      "description": "",
+      "color": "rgb(153, 229, 227)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Maggie Mays Resort"
       ]
     },
     {
