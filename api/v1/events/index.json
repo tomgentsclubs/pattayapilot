@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "generated_at": "2026-12-30T00:00:42Z",
+    "generated_at": "2026-12-30T03:45:41Z",
     "source": "elfsight",
-    "total_events": 40
+    "total_events": 41
   },
   "event_types": [
     {
@@ -1031,7 +1031,7 @@
       "venue": "Maggie Mays Jomtien",
       "venue_id": "maggie-mays-jomtien",
       "directions_url": "https://maps.app.goo.gl/gdV42oAnhfGfNwT56",
-      "image_url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/76a2bd1b-254c-497c-9e45-0dc59fa8c8fd/MMJ-December-31st-New-Year.jpg",
+      "image_url": "https://lh3.googleusercontent.com/d/1UuPKOkdT_uyWuRRUQK_PjWGtpTCYjHaC",
       "description": "",
       "color": "rgb(163, 202, 255)",
       "button_link": null,
@@ -1146,6 +1146,32 @@
       "repeat_ends_date": null,
       "tags": [
         "Maggie Mays Jomtien"
+      ]
+    },
+    {
+      "id": "daf75418-85b1-4ada-9c30-246cebd37fc2",
+      "title": "Kung & Nuch's Birthday Party",
+      "date": "2027-01-19",
+      "start_time": "14:00",
+      "end_time": "01:00",
+      "is_all_day": false,
+      "timezone": "Asia/Bangkok",
+      "event_type": "Girl Party",
+      "event_type_id": "girl-party",
+      "venue": "Free Willy",
+      "venue_id": "free-willy",
+      "directions_url": "https://maps.app.goo.gl/ET1BkkdgL9RusdeDA",
+      "image_url": "https://lh3.googleusercontent.com/d/17vsCZkPTNjkRV6P2ImFI5aiWfooD1JWm",
+      "description": "Kung & Nuch's Birthday Party at Free Willy. Free club sandwiches, free Thai food, free shots and fun ladies. 2PM until 1AM.",
+      "color": "rgb(17, 85, 178)",
+      "button_link": null,
+      "button_text": null,
+      "recurring": false,
+      "recurrence_rule": null,
+      "repeat_ends": null,
+      "repeat_ends_date": null,
+      "tags": [
+        "Free Willy"
       ]
     }
   ]
